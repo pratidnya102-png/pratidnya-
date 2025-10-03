@@ -1,0 +1,36 @@
+#include <stdio.h>
+int main() {
+    char name[30];
+    int qty;
+    float price, total;
+
+    printf("Enter patient name: ");
+    scanf("%s", name);
+
+    printf("Enter medicine quantity: ");
+    scanf("%d", &qty);
+
+    printf("Enter price per medicine: ");
+    scanf("%f", &price);
+total = qty * price;
+    printf("\n============================\n");
+
+    printf("\n===== MEDICAL BILL =====\n");
+    
+    printf("Patient : %s\n", name);
+    
+    printf("Medicine Qty : %d\n", qty);
+    
+    printf("Price per item : %.2f\n", price);
+    printf("-------------------------\n");
+    
+    printf("TOTAL BILL : %.2f\n", total);
+    
+    printf("=============================\n");
+    
+    printf("💊 Get Well Soon! 💊\n");
+    
+      printf("\n============================\n");
+
+    return 0;
+}
